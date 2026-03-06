@@ -1,0 +1,7 @@
+C:/Users/aking/source/repos/snake/snake/vcpkg_installed/x64-windows/vcpkg/blds/libpng/x64-windows-dbg/CMakeFiles/png_genfiles.dir
+C:/Users/aking/source/repos/snake/snake/vcpkg_installed/x64-windows/vcpkg/blds/libpng/x64-windows-dbg/CMakeFiles/png_shared.dir
+C:/Users/aking/source/repos/snake/snake/vcpkg_installed/x64-windows/vcpkg/blds/libpng/x64-windows-dbg/CMakeFiles/edit_cache.dir
+C:/Users/aking/source/repos/snake/snake/vcpkg_installed/x64-windows/vcpkg/blds/libpng/x64-windows-dbg/CMakeFiles/rebuild_cache.dir
+C:/Users/aking/source/repos/snake/snake/vcpkg_installed/x64-windows/vcpkg/blds/libpng/x64-windows-dbg/CMakeFiles/list_install_components.dir
+C:/Users/aking/source/repos/snake/snake/vcpkg_installed/x64-windows/vcpkg/blds/libpng/x64-windows-dbg/CMakeFiles/install.dir
+C:/Users/aking/source/repos/snake/snake/vcpkg_installed/x64-windows/vcpkg/blds/libpng/x64-windows-dbg/CMakeFiles/install/local.dir
